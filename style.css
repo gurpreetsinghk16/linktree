@@ -175,8 +175,7 @@ h1 span {
 }
 
 .links a:nth-child(6) {
-    background: var(--c2)
-}
+    background-color:#c77dff}
 
 .links a:nth-child(7) {
     background: var(--card);
