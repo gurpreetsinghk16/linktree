@@ -178,7 +178,7 @@ h1 span {
     background-color:#c77dff}
 
 .links a:nth-child(7) {
-    background: var(--card);
+    background:linear-gradient(120deg, #241432, #4b1b75);
     color: var(--ink)
 }
 
